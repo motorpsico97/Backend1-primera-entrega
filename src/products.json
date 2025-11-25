@@ -1,0 +1,22 @@
+[
+  {
+    "id": "2ff4c1d4-17c1-4894-af23-4342ba632473",
+    "title": "Auto",
+    "description": "Auto carrera",
+    "code": "ajdba",
+    "price": 2000,
+    "stock": 100,
+    "category": "Automoviles",
+    "thumbnails": []
+  },
+  {
+    "id": "79683a74-e056-436d-89b1-07149503989a",
+    "code": "0e9-015",
+    "title": "Moto",
+    "description": "Moto carrera",
+    "price": 1000,
+    "stock": 10,
+    "category": "Motocicletas",
+    "thumbnails": []
+  }
+]
